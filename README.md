@@ -77,6 +77,6 @@ This project develops and evaluates a **lightweight Vision Transformer** for mul
 5. S. Duhan, P. Gulia, N. S. Gill, T. A. C. Oliveira, and P. K. Singh, "Evaluation of lightweight and efficient deep learning models for plant disease classification," *Discover Internet of Things*, 2026, doi: 10.1007/s43926-026-00310-0.
 6. M. S. S. S. V. Garapati, "Lightweight domain adaptation for plant disease detection: A systematic study of sub-5M parameter models on PlantVillage-PlantDoc transfer," in *Proc. IEEE Int. Conf. Emerg. Techn. Comput. Intell. (ICETCI)*, 2026, doi: 10.1109/icetci71772.2026.11710606.
 7. S. N. Umar, R. Holker, and A. I. Abdullahi, "Plant ensemble model: A multi-architecture framework for plant disease classification using convolutional neural networks and transformer models," *Cureus J. Comput. Sci.*, Sep. 2026, doi: 10.7759/s44389-026-00266-w.
-8. W. Shafik, A. Tufail, L. C. De Silva, and R. A. A. H. M. Apong, "Lightweight vision transformer and ResNet-9 models for real-time plant disease detection and pest classification with SHAP explainability," *BMC Plant Biol.*, vol. 26, no. 1, art. 838, Apr. 2026, doi: 10.1186/s12870-026-08667-8.
+8. W. Shafik, A. Tufail, L. C. De Silva, and R. A. A. H. M. Apong, "Lightweight vision transformer and ResNet-9 models for real-time plant disease detection and pest classification with SHAP explainability," *BMC Plant Biol.*, vol. 26, no. 1, art. 838, Apr. 2026, doi: 10.1186/s12870-026-08667-8..
 ```[cite: 1, 2, 3, 4, 5, 6]
 
