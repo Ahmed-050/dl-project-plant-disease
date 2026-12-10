@@ -80,4 +80,3 @@ This project develops and evaluates a **lightweight Vision Transformer** for mul
 8. W. Shafik, A. Tufail, L. C. De Silva, and R. A. A. H. M. Apong, "Lightweight vision transformer and ResNet-9 models for real-time plant disease detection and pest classification with SHAP explainability," *BMC Plant Biol.*, vol. 26, no. 1, art. 838, Apr. 2026, doi: 10.1186/s12870-026-08667-8.
 ```[cite: 1, 2, 3, 4, 5, 6]
 
-Click the **Copy** button in the top-right corner of the code block above and paste it directly into your `README.md` editor on GitHub.
