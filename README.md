@@ -1,7 +1,7 @@
 # Lightweight Vision Transformer for Plant Disease Classification with Grad-CAM Explainability on Field/Real-World Images
 
 ##  Project Overview
-Plant leaf disease classifiers trained on uniform-background lab images suffer sharp accuracy drops on real-world field photographs due to natural lighting variations,shadows, and cluttered backgrounds. At the same time, heavy Vision Transformer architectures demand high compute and memory for deployment, while unverified predictions leave users unable to tell whether a model focuses on actual leaf symptoms or background noise. 
+Plant leaf disease classifiers trained on uniform-background lab images suffer sharp accuracy drops on real-world field photographsdue to natural lighting variations,shadows, and cluttered backgrounds. At the same time, heavy Vision Transformer architectures demand high compute and memory for deployment, while unverified predictions leave users unable to tell whether a model focuses on actual leaf symptoms or background noise. 
 
 This project develops and evaluates a **lightweight Vision Transformer** for multi-class plant disease classification on real-world field images from the **PlantDoc** dataset while using **Grad-CAM heatmaps** to inspect model focus on affected leaf regions.
 
