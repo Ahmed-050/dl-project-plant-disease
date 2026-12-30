@@ -20,3 +20,24 @@ gradio>=4.0.0
 numpy>=1.24.0
 onnxruntime>=1.17.0
 pillow>=10.0.0
+
+# PlantDoc Leaf Disease Classifier (MobileNetV3-Large ONNX + Gradio)
+
+Interactive plant leaf disease classification app built on the PlantDoc dataset (27 classes) using a `MobileNetV3-Large` model exported to ONNX for fast CPU inference with Gradio.
+
+- **Live Hugging Face Space:** `TODO: Add public Hugging Face Space URL`
+- **Validation / Test Accuracy:** 65.68% *(note: test split was used for validation)*[cite: 3]
+- **ONNX Model Size:** 16.15 MB (`app/mobilenetv3_large.onnx`)[cite: 3]
+- **ONNX CPU Latency:** 4.34 ms[cite: 3]
+
+## Repository Layout
+
+```text
+plantdoc-app/
+├── app/
+│   ├── app.py
+│   ├── labels.json
+│   └── mobilenetv3_large.onnx   # Required for inference (currently pending export)
+├── requirements.txt
+└── README.md
+
