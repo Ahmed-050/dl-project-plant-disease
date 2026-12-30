@@ -15,3 +15,8 @@ tensorboard>=2.14.0
 
 # Explainability (for Week 3 Grad-CAM)
 grad-cam>=1.5.0
+
+gradio>=4.0.0
+numpy>=1.24.0
+onnxruntime>=1.17.0
+pillow>=10.0.0
